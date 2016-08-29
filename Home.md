@@ -1,7 +1,7 @@
 ﻿Category ToDo　日記　PageNavigator　ヘルプ
+# HaTaKa's Wiki
 
 <p align="center">
-**HaTaKa's Wiki**
 </p>
 
 
