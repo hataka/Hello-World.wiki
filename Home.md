@@ -18,6 +18,8 @@ Normal Text
 
 Normal text
 
+<html>
 <audio src="https://github.com/kolber/audiojs/raw/master/mp3/bensound-cute.mp3" controls />
+</html>
 
 Welcome to the Hello-World wiki!
