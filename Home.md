@@ -8,7 +8,7 @@
 Normal Text
 
 <p align="center">
-  <font size=6><b>Some Links:</b></font><br>
+  <font size="10"><b>Some Links:</b></font><br>
   <a href="#">Link 1</a> |
   <a href="#">Link 2</a> |
   <a href="#">Link 3</a>
