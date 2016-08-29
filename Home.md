@@ -13,7 +13,7 @@ Normal Text
   <a href="#">Link 2</a> |
   <a href="#">Link 3</a>
   <br><br>
-  <img src="http://kahata.travel.coocan.jp/picture/Sea/sa005.jpg">
+  <img src="http://kahata.travel.coocan.jp/picture/Sea/sea005.jpg">
 </p>
 
 Normal text
