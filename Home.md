@@ -2,10 +2,11 @@
 # HaTaKa's Wiki
 
 <p align="center">
+Normal Text
+<table><tr><td>aaa</td><td>bbb</td><td>ccc</td></tr></table>
 </p>
 
 
-Normal Text
 
 
   <font size="10"><b>Some Links:</b></font><br>
