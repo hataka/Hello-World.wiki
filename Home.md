@@ -36,6 +36,12 @@
   <img src="http://kahata.travel.coocan.jp/picture/Sea/sea005.jpg">
 </p>
 
+## Memo
+
+## Links
+
+## ToDo
+
 これは<span style="color:red;">赤文字</span>です  
 <font color="Pink">ピンク</font>
 
