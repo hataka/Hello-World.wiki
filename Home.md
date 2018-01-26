@@ -39,8 +39,13 @@
 ## Memo
 
 ## Links
-
+* [README.mdファイル。マークダウン記法まとめ | codechord](http://codechord.com/2012/01/readme-markdown/)
+* [GitHub Help](https://help.github.com/categories/writing-on-github/)
 ## ToDo
+- [ ] システムダイアリー C-25 ロングラインセット 名刺入れ 丸善取り寄せ依頼注文
+- [ ] Push my commits to GitHub
+- [ ] Open a pull request
+
 
 これは<span style="color:red;">赤文字</span>です  
 <font color="Pink">ピンク</font>
