@@ -4,14 +4,11 @@
 
 # HaTaKa's Page
 ﻿  
- <font size="10"><b>Some Links:</b></font><br>
-  <a href="#">Link 1</a> |
-  <a href="#">Link 2</a> |
-  <a href="#">Link 3</a>
-  <br><br>
+ 
 <p align="center">
   <img src="http://kahata.travel.coocan.jp/picture/Sea/sea005.jpg">
 </p>
+
 | 開催予定        | 開催日          | お題                 | 参加人数|
 | --------------- |:---------------:| -------------------- | -------:|
 | Git勉強会 Vol.1 | 2013/07/06 (土) | Gitの基本操作        | 123     |
