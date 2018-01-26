@@ -1,5 +1,5 @@
 <p align="center">
-[[Home]] | [[Links]] | [[特別:Categories|カテゴリ]] | [[grep]] | [[特別:Tasks|Tasks]] | [[Filesystem]] | <ViewSource /> | [[:Category:PHP|PHP]] | [[Template:InputBox|新規作成]] | [[TODO]]
+[[Home]] | [[Links]] | [[特別:Categories|カテゴリ]] | [[grep]] | [[特別:Tasks|Tasks]] | [[Filesystem]] | <ViewSource /> | [[:Category:PHP|PHP]] | [[Template:InputBox|新規作成]] | [[TODO]] | [[ヘルプ]]
 </p>
 
 # HaTaKa's Page
