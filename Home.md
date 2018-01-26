@@ -2,6 +2,7 @@
 [[Home]] | [[特別:Allpages|全ページ]] | [[特別:Categories|カテゴリ]] | [[grep]] | [[特別:Tasks|Tasks]] | [[Filesystem]] | <ViewSource /> | [[:Category:PHP|PHP]] | [[Template:InputBox|新規作成]] | [[TODO]]
 </p>
 ==﻿ HaTaKa's Wiki ==
+
  <font size="10"><b>Some Links:</b></font><br>
   <a href="#">Link 1</a> |
   <a href="#">Link 2</a> |
