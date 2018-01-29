@@ -1,1 +1,1 @@
-test
+* [@nifty](http://www.nifty.com)
