@@ -1,5 +1,1 @@
-#### [@nifty](http://www.nifty.com)
-* [メール一覧](https://mail.nifty.com/mailer/)
-* [会員サポート](http://support.nifty.com/support/)
 #### [google](http://www.google.co.jp/)
-*[gmail](https://mail.google.com/mail/u/0/?tab=wm#inbox)
